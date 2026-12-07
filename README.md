@@ -21,4 +21,4 @@ npm run dev
 
 GitHub Actions передаёт в сборку путь сайта. Один и тот же workflow подходит для `username.github.io/repository/` и публикации в корне `username.github.io`.
 
-В дизайне использованы принципы [Unslop Дамира Соколовского](https://github.com/heydamir/unslop/tree/main/skills/unslop).
+
